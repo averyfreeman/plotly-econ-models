@@ -1,0 +1,490 @@
+{
+  "title": "Economic policy scenario snapshot",
+  "currency": "USD",
+  "units": {
+    "debtToGdpPct": "%",
+    "realGrowthPct": "%",
+    "effectiveRatePct": "%",
+    "bottom60ReliefBillionsPerYear": "USD billions/year",
+    "perHouseholdReliefUsdPerYear": "USD/household/year",
+    "totalDeficitBillions": "USD billions"
+  },
+  "provenance": {
+    "sourceArtifact": "jupyter/Notebook.ipynb",
+    "sourceCells": [
+      2,
+      3
+    ],
+    "modelPeriod": [
+      2026,
+      2036
+    ],
+    "snapshotDate": "2026-12-08",
+    "status": "Static prototype fixture generated from the supplied deterministic model; not a forecast or validated causal estimate."
+  },
+  "assumptions": [
+    "The 2026 starting state, equations, policy overrides, and bounds are inherited from the supplied modeling scripts.",
+    "Approximate per-household relief divides aggregate bottom-60% relief by the supplied 78 million household assumption.",
+    "The notebook snapshot is copied data; this Next.js app does not import or execute the notebook or D3 project."
+  ],
+  "scenarios": [
+    {
+      "id": "baseline",
+      "name": "Supplied all-off baseline",
+      "description": "All modeled policy inputs are set to zero.",
+      "overrides": {},
+      "series": [
+        {
+          "year": 2026,
+          "debtToGdpPct": 100.2,
+          "realGrowthPct": 1.7999999999999998,
+          "effectiveRatePct": 4.1000000000000005,
+          "bottom60ReliefBillionsPerYear": 0.0,
+          "perHouseholdReliefUsdPerYear": 0.0,
+          "totalDeficitBillions": 2172.5420000000004
+        },
+        {
+          "year": 2027,
+          "debtToGdpPct": 102.8869481765835,
+          "realGrowthPct": 1.7999999999999998,
+          "effectiveRatePct": 4.1000000000000005,
+          "bottom60ReliefBillionsPerYear": 0.0,
+          "perHouseholdReliefUsdPerYear": 0.0,
+          "totalDeficitBillions": 2299.3742220000004
+        },
+        {
+          "year": 2028,
+          "debtToGdpPct": 105.57131770808388,
+          "realGrowthPct": 1.7999999999999998,
+          "effectiveRatePct": 4.1000000000000005,
+          "bottom60ReliefBillionsPerYear": 0.0,
+          "perHouseholdReliefUsdPerYear": 0.0,
+          "totalDeficitBillions": 2432.9924011020003
+        },
+        {
+          "year": 2029,
+          "debtToGdpPct": 108.25311106920854,
+          "realGrowthPct": 1.7999999999999998,
+          "effectiveRatePct": 4.1000000000000005,
+          "bottom60ReliefBillionsPerYear": 0.0,
+          "perHouseholdReliefUsdPerYear": 0.0,
+          "totalDeficitBillions": 2573.741366659182
+        },
+        {
+          "year": 2030,
+          "debtToGdpPct": 110.93233073228991,
+          "realGrowthPct": 1.7999999999999998,
+          "effectiveRatePct": 4.1000000000000005,
+          "bottom60ReliefBillionsPerYear": 0.0,
+          "perHouseholdReliefUsdPerYear": 0.0,
+          "totalDeficitBillions": 2721.9828834429127
+        },
+        {
+          "year": 2031,
+          "debtToGdpPct": 113.60897916728771,
+          "realGrowthPct": 1.7999999999999998,
+          "effectiveRatePct": 4.1000000000000005,
+          "bottom60ReliefBillionsPerYear": 0.0,
+          "perHouseholdReliefUsdPerYear": 0.0,
+          "totalDeficitBillions": 2878.0964634863058
+        },
+        {
+          "year": 2032,
+          "debtToGdpPct": 116.28305884179129,
+          "realGrowthPct": 1.7999999999999998,
+          "effectiveRatePct": 4.1000000000000005,
+          "bottom60ReliefBillionsPerYear": 0.0,
+          "perHouseholdReliefUsdPerYear": 0.0,
+          "totalDeficitBillions": 3042.4802161480116
+        },
+        {
+          "year": 2033,
+          "debtToGdpPct": 118.95457222102182,
+          "realGrowthPct": 1.7999999999999998,
+          "effectiveRatePct": 4.1000000000000005,
+          "bottom60ReliefBillionsPerYear": 0.0,
+          "perHouseholdReliefUsdPerYear": 0.0,
+          "totalDeficitBillions": 3215.551738170516
+        },
+        {
+          "year": 2034,
+          "debtToGdpPct": 121.62352176783465,
+          "realGrowthPct": 1.7999999999999998,
+          "effectiveRatePct": 4.1000000000000005,
+          "bottom60ReliefBillionsPerYear": 0.0,
+          "perHouseholdReliefUsdPerYear": 0.0,
+          "totalDeficitBillions": 3397.749045588681
+        },
+        {
+          "year": 2035,
+          "debtToGdpPct": 124.28990994272155,
+          "realGrowthPct": 1.7999999999999998,
+          "effectiveRatePct": 4.1000000000000005,
+          "bottom60ReliefBillionsPerYear": 0.0,
+          "perHouseholdReliefUsdPerYear": 0.0,
+          "totalDeficitBillions": 3589.5315494294236
+        },
+        {
+          "year": 2036,
+          "debtToGdpPct": 126.95373920381299,
+          "realGrowthPct": 1.7999999999999998,
+          "effectiveRatePct": 4.1000000000000005,
+          "bottom60ReliefBillionsPerYear": 0.0,
+          "perHouseholdReliefUsdPerYear": 0.0,
+          "totalDeficitBillions": 3791.381077232445
+        }
+      ]
+    },
+    {
+      "id": "tax-only",
+      "name": "Tax & enforcement only",
+      "description": "The supplied enforcement and tax-reform preset.",
+      "overrides": {
+        "irs_high_end_audit_capture": 200,
+        "repeal_stepped_up_basis": 80,
+        "curb_grat_dynasty_trusts": 50,
+        "selective_post_2001_tax_revert": 500
+      },
+      "series": [
+        {
+          "year": 2026,
+          "debtToGdpPct": 100.2,
+          "realGrowthPct": 1.7999999999999998,
+          "effectiveRatePct": 4.1000000000000005,
+          "bottom60ReliefBillionsPerYear": 0.0,
+          "perHouseholdReliefUsdPerYear": 0.0,
+          "totalDeficitBillions": 1757.5420000000001
+        },
+        {
+          "year": 2027,
+          "debtToGdpPct": 101.6021980063154,
+          "realGrowthPct": 1.7999999999999998,
+          "effectiveRatePct": 4.1000000000000005,
+          "bottom60ReliefBillionsPerYear": 0.0,
+          "perHouseholdReliefUsdPerYear": 0.0,
+          "totalDeficitBillions": 1452.359222
+        },
+        {
+          "year": 2028,
+          "debtToGdpPct": 101.82186927450878,
+          "realGrowthPct": 1.7999999999999998,
+          "effectiveRatePct": 4.1000000000000005,
+          "bottom60ReliefBillionsPerYear": 0.0,
+          "perHouseholdReliefUsdPerYear": 0.0,
+          "totalDeficitBillions": 1551.2497861020001
+        },
+        {
+          "year": 2029,
+          "debtToGdpPct": 102.14072426664313,
+          "realGrowthPct": 1.7999999999999998,
+          "effectiveRatePct": 4.1000000000000005,
+          "bottom60ReliefBillionsPerYear": 0.0,
+          "perHouseholdReliefUsdPerYear": 0.0,
+          "totalDeficitBillions": 1655.8473044441823
+        },
+        {
+          "year": 2030,
+          "debtToGdpPct": 102.5546614909319,
+          "realGrowthPct": 1.7999999999999998,
+          "effectiveRatePct": 4.1000000000000005,
+          "bottom60ReliefBillionsPerYear": 0.0,
+          "perHouseholdReliefUsdPerYear": 0.0,
+          "totalDeficitBillions": 1766.4551646770979
+        },
+        {
+          "year": 2031,
+          "debtToGdpPct": 103.05974487433933,
+          "realGrowthPct": 1.7999999999999998,
+          "effectiveRatePct": 4.1000000000000005,
+          "bottom60ReliefBillionsPerYear": 0.0,
+          "perHouseholdReliefUsdPerYear": 0.0,
+          "totalDeficitBillions": 1883.3921082510926
+        },
+        {
+          "year": 2032,
+          "debtToGdpPct": 103.65219709493462,
+          "realGrowthPct": 1.7999999999999998,
+          "effectiveRatePct": 4.1000000000000005,
+          "bottom60ReliefBillionsPerYear": 0.0,
+          "perHouseholdReliefUsdPerYear": 0.0,
+          "totalDeficitBillions": 2006.9929823481548
+        },
+        {
+          "year": 2033,
+          "debtToGdpPct": 104.32839318299953,
+          "realGrowthPct": 1.7999999999999998,
+          "effectiveRatePct": 4.1000000000000005,
+          "bottom60ReliefBillionsPerYear": 0.0,
+          "perHouseholdReliefUsdPerYear": 0.0,
+          "totalDeficitBillions": 2137.6095277848653
+        },
+        {
+          "year": 2034,
+          "debtToGdpPct": 105.08485438005697,
+          "realGrowthPct": 1.7999999999999998,
+          "effectiveRatePct": 4.1000000000000005,
+          "bottom60ReliefBillionsPerYear": 0.0,
+          "perHouseholdReliefUsdPerYear": 0.0,
+          "totalDeficitBillions": 2275.611204577219
+        },
+        {
+          "year": 2035,
+          "debtToGdpPct": 105.91824224542444,
+          "realGrowthPct": 1.7999999999999998,
+          "effectiveRatePct": 4.1000000000000005,
+          "bottom60ReliefBillionsPerYear": 0.0,
+          "perHouseholdReliefUsdPerYear": 0.0,
+          "totalDeficitBillions": 2421.3860569364915
+        },
+        {
+          "year": 2036,
+          "debtToGdpPct": 106.82535300031519,
+          "realGrowthPct": 1.7999999999999998,
+          "effectiveRatePct": 4.1000000000000005,
+          "bottom60ReliefBillionsPerYear": 0.0,
+          "perHouseholdReliefUsdPerYear": 0.0,
+          "totalDeficitBillions": 2575.341619547303
+        }
+      ]
+    },
+    {
+      "id": "supply-housing",
+      "name": "Supply-side public option + housing",
+      "description": "The supplied tariff, public-option, FedNow, and starter-home preset.",
+      "overrides": {
+        "repeal_input_tariffs_pct": 1.0,
+        "repeal_noncompeting_tariffs_pct": 1.0,
+        "concentration_trigger_n": 4,
+        "public_option_utilities_pct": 1.0,
+        "fednow_retail_mandate_pct": 1.0,
+        "federal_starter_home_capex": 200,
+        "federal_zoning_preemption": 1.0
+      },
+      "series": [
+        {
+          "year": 2026,
+          "debtToGdpPct": 100.2,
+          "realGrowthPct": 2.3728645161290323,
+          "effectiveRatePct": 3.691722648752399,
+          "bottom60ReliefBillionsPerYear": 105.8,
+          "perHouseholdReliefUsdPerYear": 1356.4102564102564,
+          "totalDeficitBillions": 2345.7228891554705
+        },
+        {
+          "year": 2027,
+          "debtToGdpPct": 103.33131196945571,
+          "realGrowthPct": 2.4718078457050123,
+          "effectiveRatePct": 3.481653550863724,
+          "bottom60ReliefBillionsPerYear": 199.2,
+          "perHouseholdReliefUsdPerYear": 2553.846153846154,
+          "totalDeficitBillions": 2400.7310888356815
+        },
+        {
+          "year": 2028,
+          "debtToGdpPct": 106.34937984804138,
+          "realGrowthPct": 2.562842835453287,
+          "effectiveRatePct": 3.271584452975048,
+          "bottom60ReliefBillionsPerYear": 292.6,
+          "perHouseholdReliefUsdPerYear": 3751.2820512820513,
+          "totalDeficitBillions": 2447.9506592839966
+        },
+        {
+          "year": 2029,
+          "debtToGdpPct": 109.26204653172161,
+          "realGrowthPct": 2.646876134336325,
+          "effectiveRatePct": 3.0615153550863727,
+          "bottom60ReliefBillionsPerYear": 386.0,
+          "perHouseholdReliefUsdPerYear": 4948.717948717948,
+          "totalDeficitBillions": 2486.6155560225743
+        },
+        {
+          "year": 2030,
+          "debtToGdpPct": 112.05337989615023,
+          "realGrowthPct": 2.632174360086601,
+          "effectiveRatePct": 3.0615153550863727,
+          "bottom60ReliefBillionsPerYear": 386.0,
+          "perHouseholdReliefUsdPerYear": 4948.717948717948,
+          "totalDeficitBillions": 2601.8044630464924
+        },
+        {
+          "year": 2031,
+          "debtToGdpPct": 114.80929320998156,
+          "realGrowthPct": 2.6180693026433532,
+          "effectiveRatePct": 3.0615153550863727,
+          "bottom60ReliefBillionsPerYear": 386.0,
+          "perHouseholdReliefUsdPerYear": 4948.717948717948,
+          "totalDeficitBillions": 2721.867493399728
+        },
+        {
+          "year": 2032,
+          "debtToGdpPct": 117.53139026481261,
+          "realGrowthPct": 2.6045329874806114,
+          "effectiveRatePct": 3.0615153550863727,
+          "bottom60ReliefBillionsPerYear": 386.0,
+          "perHouseholdReliefUsdPerYear": 4948.717948717948,
+          "totalDeficitBillions": 2847.000361221677
+        },
+        {
+          "year": 2033,
+          "debtToGdpPct": 120.22117686165859,
+          "realGrowthPct": 2.591539022696986,
+          "effectiveRatePct": 3.0615153550863727,
+          "bottom60ReliefBillionsPerYear": 386.0,
+          "perHouseholdReliefUsdPerYear": 4948.717948717948,
+          "totalDeficitBillions": 2977.406376447796
+        },
+        {
+          "year": 2034,
+          "debtToGdpPct": 122.88006770083089,
+          "realGrowthPct": 2.5790624899803234,
+          "effectiveRatePct": 3.0615153550863727,
+          "bottom60ReliefBillionsPerYear": 386.0,
+          "perHouseholdReliefUsdPerYear": 4948.717948717948,
+          "totalDeficitBillions": 3113.296732693293
+        },
+        {
+          "year": 2035,
+          "debtToGdpPct": 125.50939270838626,
+          "realGrowthPct": 2.567079844513043,
+          "effectiveRatePct": 3.0615153550863727,
+          "bottom60ReliefBillionsPerYear": 386.0,
+          "perHouseholdReliefUsdPerYear": 4948.717948717948,
+          "totalDeficitBillions": 3254.890805859557
+        },
+        {
+          "year": 2036,
+          "debtToGdpPct": 128.1104028523104,
+          "realGrowthPct": 2.5555688229717584,
+          "effectiveRatePct": 3.0615153550863727,
+          "bottom60ReliefBillionsPerYear": 386.0,
+          "perHouseholdReliefUsdPerYear": 4948.717948717948,
+          "totalDeficitBillions": 3402.4164638574675
+        }
+      ]
+    },
+    {
+      "id": "full-package",
+      "name": "Full comprehensive package",
+      "description": "The supplied bundled policy preset.",
+      "overrides": {
+        "irs_high_end_audit_capture": 150,
+        "repeal_stepped_up_basis": 80,
+        "curb_grat_dynasty_trusts": 50,
+        "repeal_input_tariffs_pct": 1.0,
+        "repeal_noncompeting_tariffs_pct": 1.0,
+        "high_skill_immigration_boost": 0.8,
+        "federal_basic_rd_grants": 50,
+        "concentration_trigger_n": 5,
+        "public_option_utilities_pct": 1.0,
+        "fednow_retail_mandate_pct": 1.0,
+        "federal_starter_home_capex": 200,
+        "federal_zoning_preemption": 1.0,
+        "open_market_buyback_ban": 1.0,
+        "undistributed_profits_tax_rate": 0.35,
+        "k12_and_free_college_outlay": 225,
+        "luxury_ed_and_top2_tax_offset": 260
+      },
+      "series": [
+        {
+          "year": 2026,
+          "debtToGdpPct": 100.2,
+          "realGrowthPct": 2.377858064516129,
+          "effectiveRatePct": 3.684707293666027,
+          "bottom60ReliefBillionsPerYear": 110.1,
+          "perHouseholdReliefUsdPerYear": 1411.5384615384614,
+          "totalDeficitBillions": 2234.693779558542
+        },
+        {
+          "year": 2027,
+          "debtToGdpPct": 102.99111399468109,
+          "realGrowthPct": 2.8070538828065468,
+          "effectiveRatePct": 3.4746381957773513,
+          "bottom60ReliefBillionsPerYear": 236.83333333333331,
+          "perHouseholdReliefUsdPerYear": 3036.324786324786,
+          "totalDeficitBillions": 2015.6502529015124
+        },
+        {
+          "year": 2028,
+          "debtToGdpPct": 104.55096600644498,
+          "realGrowthPct": 3.2241812599264286,
+          "effectiveRatePct": 3.2645690978886757,
+          "bottom60ReliefBillionsPerYear": 363.5666666666666,
+          "perHouseholdReliefUsdPerYear": 4661.11111111111,
+          "totalDeficitBillions": 2053.427951445938
+        },
+        {
+          "year": 2029,
+          "debtToGdpPct": 105.72367404128367,
+          "realGrowthPct": 3.6294162643211685,
+          "effectiveRatePct": 3.0545000000000004,
+          "bottom60ReliefBillionsPerYear": 490.3,
+          "perHouseholdReliefUsdPerYear": 6285.897435897436,
+          "totalDeficitBillions": 2087.430496834323
+        },
+        {
+          "year": 2030,
+          "debtToGdpPct": 106.48719360427286,
+          "realGrowthPct": 3.606408514058611,
+          "effectiveRatePct": 3.0545000000000004,
+          "bottom60ReliefBillionsPerYear": 490.3,
+          "perHouseholdReliefUsdPerYear": 6285.897435897436,
+          "totalDeficitBillions": 2200.6898248957978
+        },
+        {
+          "year": 2031,
+          "debtToGdpPct": 107.27113387527842,
+          "realGrowthPct": 3.584560480425876,
+          "effectiveRatePct": 3.0545000000000004,
+          "bottom60ReliefBillionsPerYear": 490.3,
+          "perHouseholdReliefUsdPerYear": 6285.897435897436,
+          "totalDeficitBillions": 2319.5519555940045
+        },
+        {
+          "year": 2032,
+          "debtToGdpPct": 108.07381162911562,
+          "realGrowthPct": 3.5638048261516437,
+          "effectiveRatePct": 3.0545000000000004,
+          "bottom60ReliefBillionsPerYear": 490.3,
+          "perHouseholdReliefUsdPerYear": 6285.897435897436,
+          "totalDeficitBillions": 2444.2808312722477
+        },
+        {
+          "year": 2033,
+          "debtToGdpPct": 108.89365487607299,
+          "realGrowthPct": 3.5440789148232192,
+          "effectiveRatePct": 3.0545000000000004,
+          "bottom60ReliefBillionsPerYear": 490.3,
+          "perHouseholdReliefUsdPerYear": 6285.897435897436,
+          "totalDeficitBillions": 2575.1524748378106
+        },
+        {
+          "year": 2034,
+          "debtToGdpPct": 109.7291938694071,
+          "realGrowthPct": 3.5253244127144825,
+          "effectiveRatePct": 3.0545000000000004,
+          "bottom60ReliefBillionsPerYear": 490.3,
+          "perHouseholdReliefUsdPerYear": 6285.897435897436,
+          "totalDeficitBillions": 2712.4555327614526
+        },
+        {
+          "year": 2035,
+          "debtToGdpPct": 110.57905301171654,
+          "realGrowthPct": 3.5074869306267695,
+          "effectiveRatePct": 3.0545000000000004,
+          "bottom60ReliefBillionsPerYear": 490.3,
+          "perHouseholdReliefUsdPerYear": 6285.897435897436,
+          "totalDeficitBillions": 2856.491842196974
+        },
+        {
+          "year": 2036,
+          "debtToGdpPct": 111.44194355570608,
+          "realGrowthPct": 3.490515701113971,
+          "effectiveRatePct": 3.0545000000000004,
+          "bottom60ReliefBillionsPerYear": 490.3,
+          "perHouseholdReliefUsdPerYear": 6285.897435897436,
+          "totalDeficitBillions": 3007.577023283815
+        }
+      ]
+    }
+  ]
+}
